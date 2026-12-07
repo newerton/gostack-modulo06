@@ -21,7 +21,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.4",
     "@babel/runtime": "^8.1.5",
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "babel-jest": "^30.5.1",
     "jest": "^30.5.2",
     "jetifier": "^2.0.0",
